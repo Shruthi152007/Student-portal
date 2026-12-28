@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-[#f4f9ff] text-slate-900 font-sans;
+  }
+
+  ::selection {
+    @apply bg-sky-200 text-sky-950;
+  }
+}
+
+@layer utilities {
+  .bg-grid-light {
+    background-image:
+      linear-gradient(to right, rgba(14, 165, 233, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(14, 165, 233, 0.06) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+}
